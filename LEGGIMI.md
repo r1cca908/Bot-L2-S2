@@ -25,7 +25,7 @@
    ```
    Facoltativo, per le notifiche sul telefono: `python telegram_notify.py configure`.
 3. Doppio clic su `Avvia_L2S2.cmd`. Il bot parte **in pausa**.
-4. Apri http://127.0.0.1:8003, controlla con "Anteprima segnali" che legga i dati, poi premi **Attiva strategia**.
+4. Apri http://129.0.0.1:8003, controlla con "Anteprima segnali" che legga i dati, poi premi **Attiva strategia**.
 
 ## Comandi della dashboard
 - **Attiva / Metti in pausa:** in pausa non apre nuovi trade, ma continua a gestire stop e uscite di quelli aperti.
